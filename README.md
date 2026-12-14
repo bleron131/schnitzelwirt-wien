@@ -1,3 +1,17 @@
+# Schnitzelwirt Wien – Demo-Redesign
+
+Demo-Entwurf von Bleron Mustafa für den Schnitzelwirt, Neubaugasse 52, 1070 Wien.
+**Nicht die offizielle Website des Betriebs.** Alle Seiten sind auf `noindex` gesetzt.
+
+- Lokal ansehen: `index.html` im Browser öffnen.
+- Analyse, Konzept, Bildquellen und Checkliste: [`Projekt.md`](Projekt.md)
+- Hosting: Netlify liest `_headers`, Apache liest `.htaccess`.
+
+Die Originalfotos und das Wirtshausschild stammen von https://www.schnitzelwirt.co.at/.
+Eine Nutzungserlaubnis liegt nicht vor; vor einer öffentlichen Präsentation klären.
+
+---
+
 # Kunden-Website-Vorlage
 
 Vorlage für neue Kunden-Websites. Enthält schon:

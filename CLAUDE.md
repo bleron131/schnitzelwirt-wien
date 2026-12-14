@@ -27,4 +27,19 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 
 ## Kunde
 
-_(noch nicht ausgefüllt)_
+- **Name:** Schnitzelwirt (Betreiber laut Originalseite: Zeiner & Partner OHG)
+- **Adresse:** Neubaugasse 52, 1070 Wien, Österreich · Telefon +43 1 523 37 71
+- **Originalseite:** https://www.schnitzelwirt.co.at/ · Facebook: https://www.facebook.com/Schnitzelwirt1/
+- **Was:** Traditionelles Wiener Wirtshaus, bekannt für sehr grosse Wiener Schnitzel. Vor über 50 Jahren
+  von Günther und Helene Schmidt gegründet, heute von den beiden Töchtern geführt.
+- **Zielgruppe:** Wiener Stammgäste und Touristen; Gruppen ab 5 Personen reservieren telefonisch.
+- **Küchenzeiten:** Di – Sa 10:45 – 21:30 Uhr; So, Mo und Feiertage geschlossen.
+- **Ziel der Seite:** anrufen (Reservierung ab 5 Personen) oder vorbeikommen.
+- **Seiten:** Start, Familie/Geschichte, Rundgang (Matterport-Link), Fotos, Anfahrt, Reservierung, Impressum, Datenschutz.
+- **Design:** Farben #321E17 (Text), #FFF8E9 (Papier), #A5261D (Paprika-Rot); Schriften Fraunces (Titel)
+  und DM Sans (Text), lokal in `fonts/`; Stil: herzhaft, familiär, traditionsbewusst; Karomuster der Tischwäsche.
+- **Sprache:** Deutsch (Österreich, mit ß).
+- **Art des Projekts:** Demo-Entwurf von Bleron Mustafa fürs Portfolio, NICHT die offizielle Website.
+  Regeln des Masterprompts gelten (reines HTML/CSS/JS, strenge CSP, keine externen Anfragen, noindex).
+- **Offen:** Vorbild-Recherche (Schritt 3), Bildrechte der Originalfotos, Pflichtangaben im Impressum.
+  Details in `Projekt.md`.
