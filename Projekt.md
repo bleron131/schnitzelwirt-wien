@@ -34,7 +34,7 @@ Netlify liest _headers im Auslieferungsverzeichnis. Auf Apache gilt .htaccess mi
 - KI-Look entfernt: Pill-Buttons, Schatten, schräge Polaroids, Bogen-Bildausschnitte, Deko-Icons. Jetzt eckige Buttons, feine Linien, asymmetrisches 12-Spalten-Raster.
 - Animationen ergänzt: Hero-Bild setzt sich, Titel steigt auf, Abschnitte blenden beim Scrollen ein (IntersectionObserver, nur transform/opacity, prefers-reduced-motion, ohne JS sichtbar).
 - Karomuster als SVG statt CSS-Verlauf.
-- Hero-Bild in 800, 1280 und 1800 px als WebP mit srcset.
+- Hero-Bild: Gastgarten-Foto der Originalseite (das Wikimedia-Symbolfoto wurde entfernt). Original nur 930 px breit, für den Desktop ein Foto in höherer Auflösung vom Betrieb anfragen.
 
 ## Offen
 - Vorbild-Recherche (Schritt 3, mind. 5 Websites mit Links) wurde in diesem Durchgang nicht gemacht.
@@ -45,7 +45,6 @@ Netlify liest _headers im Auslieferungsverzeichnis. Auf Apache gilt .htaccess mi
 
 https://www.schnitzelwirt.co.at/
 
-hero-800.webp, hero-1280.webp, hero-1800.webp — Wiener Schnitzel 2012 · Holger.Ellgaard · CC BY-SA 3.0 · skaliert, Ausschnitt und WebP unter derselben Lizenz https://commons.wikimedia.org/wiki/File:Wiener_Schnitzel_2012.jpg https://creativecommons.org/licenses/by-sa/3.0/
 Prüfgrundlagen
 https://www.w3.org/TR/WCAG22/
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy
